@@ -1,0 +1,13 @@
+{
+  "version": "1.0.32",
+  "bundle": "bundle-1.0.32.zip",
+  "checksum": "b9616ab29d825b6adb589c4c7d7d36ed50876aaf7409cda11aabf3e7fe684e5c",
+  "native": 20,
+  "date": "2026-12-09",
+  "notes": {
+    "fr": "Les rendez-vous du calendrier du téléphone (Google, Samsung) affichés dans l'agenda peuvent aussi être envoyés à Sitdown : Réglages > Maintenance > Envoyer les rendez-vous du téléphone vers Sitdown.",
+    "en": "Phone calendar events (Google, Samsung) shown in the agenda can now be sent to Sitdown: Settings > Maintenance > Send phone-only events to Sitdown.",
+    "de": "Termine aus dem Handy-Kalender (Google, Samsung) können jetzt an Sitdown gesendet werden: Einstellungen > Wartung > Termine vom Telefon an Sitdown senden."
+  },
+  "sig": "eMtx8vIhc9pIuruV2rtK8sMvBGq85o/XcrfrMomM6LB3u3vas+M6w9qZ8gVsMmmdF+hO0+suOHwR0+hroQpTLQ=="
+}
